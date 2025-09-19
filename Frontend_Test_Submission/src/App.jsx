@@ -15,7 +15,7 @@ import UrlStatisticsPage from "./components/UrlStatisticsPage";
 function App() {
   return (
     <Router>
-      <AppBar position="static">
+      <AppBar position="static" >
         <Toolbar>
           <Typography variant="h4" fontWeight={600} sx={{ flexGrow: 1 }}>
             URL Shortener App
